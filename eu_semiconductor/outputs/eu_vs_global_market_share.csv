@@ -1,0 +1,19 @@
+region,year,global_market_share_pct,govt_subsidy_bn
+Taiwan,2015,22.0,35
+South Korea,2015,20.8,19
+China,2015,15.7,150
+USA,2015,11.6,52
+Japan,2015,10.8,13
+EU,2015,8.2,43
+Taiwan,2019,21.6,35
+South Korea,2019,20.3,19
+China,2019,16.3,150
+USA,2019,12.0,52
+Japan,2019,10.9,13
+EU,2019,8.2,43
+Taiwan,2024,22.1,35
+South Korea,2024,21.4,19
+China,2024,16.8,150
+USA,2024,11.7,52
+Japan,2024,11.1,13
+EU,2024,9.2,43

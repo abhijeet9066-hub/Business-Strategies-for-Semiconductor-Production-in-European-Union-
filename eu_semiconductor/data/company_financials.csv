@@ -1,0 +1,601 @@
+company,country,segment,year,quarter,revenue_bn_eur,capex_bn_eur,rnd_spend_bn_eur,employees,gross_margin_pct,ebitda_margin_pct
+ASML,Netherlands,Equipment,2015,Q1,1.756,0.179,0.186,43537,48.4,32.7
+ASML,Netherlands,Equipment,2015,Q2,1.874,0.198,0.222,41177,45.8,25.8
+ASML,Netherlands,Equipment,2015,Q3,2.083,0.252,0.336,40485,37.9,24.2
+ASML,Netherlands,Equipment,2015,Q4,2.287,0.247,0.346,42388,29.6,30.2
+ASML,Netherlands,Equipment,2016,Q1,1.825,0.171,0.307,41748,32.1,27.4
+ASML,Netherlands,Equipment,2016,Q2,2.071,0.176,0.395,40986,50.5,22.8
+ASML,Netherlands,Equipment,2016,Q3,2.331,0.247,0.459,43155,59.9,37.4
+ASML,Netherlands,Equipment,2016,Q4,2.421,0.396,0.465,40271,34.7,16.1
+ASML,Netherlands,Equipment,2017,Q1,1.812,0.214,0.331,41398,37.6,28.6
+ASML,Netherlands,Equipment,2017,Q2,2.079,0.188,0.413,43143,34.8,15.1
+ASML,Netherlands,Equipment,2017,Q3,2.216,0.43,0.378,42961,54.2,16.9
+ASML,Netherlands,Equipment,2017,Q4,2.365,0.475,0.384,41289,30.2,22.8
+ASML,Netherlands,Equipment,2018,Q1,2.066,0.35,0.39,41883,32.1,32.8
+ASML,Netherlands,Equipment,2018,Q2,2.145,0.4,0.335,43138,44.8,28.1
+ASML,Netherlands,Equipment,2018,Q3,2.353,0.224,0.243,42572,38.7,27.7
+ASML,Netherlands,Equipment,2018,Q4,2.552,0.528,0.319,41623,53.7,20.7
+ASML,Netherlands,Equipment,2019,Q1,2.121,0.218,0.409,43294,49.5,36.8
+ASML,Netherlands,Equipment,2019,Q2,2.311,0.474,0.356,43291,58.5,23.0
+ASML,Netherlands,Equipment,2019,Q3,2.558,0.244,0.314,41693,55.8,36.5
+ASML,Netherlands,Equipment,2019,Q4,2.727,0.378,0.333,40403,39.5,38.6
+ASML,Netherlands,Equipment,2020,Q1,2.295,0.409,0.313,43981,60.7,21.3
+ASML,Netherlands,Equipment,2020,Q2,2.39,0.358,0.311,41096,29.3,30.2
+ASML,Netherlands,Equipment,2020,Q3,2.666,0.317,0.509,40906,32.9,27.2
+ASML,Netherlands,Equipment,2020,Q4,2.907,0.634,0.361,42722,53.9,20.9
+ASML,Netherlands,Equipment,2021,Q1,2.426,0.409,0.396,42150,31.1,35.9
+ASML,Netherlands,Equipment,2021,Q2,2.521,0.216,0.401,42745,28.6,27.8
+ASML,Netherlands,Equipment,2021,Q3,2.757,0.308,0.454,40632,51.5,24.7
+ASML,Netherlands,Equipment,2021,Q4,2.96,0.62,0.556,40983,50.4,35.4
+ASML,Netherlands,Equipment,2022,Q1,2.568,0.292,0.281,43668,58.6,30.8
+ASML,Netherlands,Equipment,2022,Q2,2.854,0.364,0.385,42949,58.5,37.2
+ASML,Netherlands,Equipment,2022,Q3,2.985,0.274,0.347,43673,48.6,15.2
+ASML,Netherlands,Equipment,2022,Q4,3.242,0.305,0.539,39921,33.5,28.7
+ASML,Netherlands,Equipment,2023,Q1,2.923,0.326,0.5,40896,39.1,33.7
+ASML,Netherlands,Equipment,2023,Q2,3.165,0.545,0.496,40293,40.5,21.6
+ASML,Netherlands,Equipment,2023,Q3,3.397,0.388,0.67,41551,58.3,30.8
+ASML,Netherlands,Equipment,2023,Q4,3.637,0.585,0.543,40720,52.6,22.0
+ASML,Netherlands,Equipment,2024,Q1,3.337,0.35,0.648,43906,59.1,24.3
+ASML,Netherlands,Equipment,2024,Q2,3.631,0.298,0.7,41698,60.9,39.1
+ASML,Netherlands,Equipment,2024,Q3,3.918,0.525,0.725,41231,33.8,28.9
+ASML,Netherlands,Equipment,2024,Q4,4.283,0.904,0.726,42294,31.3,30.4
+Infineon,Germany,IDM,2015,Q1,4.664,0.946,0.812,59142,51.9,24.0
+Infineon,Germany,IDM,2015,Q2,5.196,1.005,0.97,60396,45.4,27.5
+Infineon,Germany,IDM,2015,Q3,5.549,1.064,0.916,59171,55.1,37.3
+Infineon,Germany,IDM,2015,Q4,5.951,0.554,0.939,55308,43.8,28.6
+Infineon,Germany,IDM,2016,Q1,4.708,0.397,0.488,59871,40.2,18.2
+Infineon,Germany,IDM,2016,Q2,5.018,0.768,0.888,56351,49.2,17.1
+Infineon,Germany,IDM,2016,Q3,5.526,0.86,0.905,59311,61.2,27.9
+Infineon,Germany,IDM,2016,Q4,5.916,0.741,1.062,56670,42.9,17.0
+Infineon,Germany,IDM,2017,Q1,5.233,0.718,0.614,56007,36.5,28.7
+Infineon,Germany,IDM,2017,Q2,5.708,0.68,1.116,59379,46.8,30.3
+Infineon,Germany,IDM,2017,Q3,6.196,0.86,0.773,57164,53.8,15.4
+Infineon,Germany,IDM,2017,Q4,6.593,0.618,0.983,57846,33.9,25.8
+Infineon,Germany,IDM,2018,Q1,6.269,1.059,0.655,57272,49.3,27.6
+Infineon,Germany,IDM,2018,Q2,6.678,1.335,1.108,56045,30.4,31.1
+Infineon,Germany,IDM,2018,Q3,7.316,1.548,1.153,57351,49.9,26.5
+Infineon,Germany,IDM,2018,Q4,7.855,1.228,1.525,57339,60.7,37.6
+Infineon,Germany,IDM,2019,Q1,6.755,0.608,0.891,60000,28.8,35.4
+Infineon,Germany,IDM,2019,Q2,7.372,1.309,1.201,60189,53.0,35.1
+Infineon,Germany,IDM,2019,Q3,8.003,0.956,0.942,59453,55.4,39.8
+Infineon,Germany,IDM,2019,Q4,8.548,1.613,1.146,60498,57.2,25.7
+Infineon,Germany,IDM,2020,Q1,6.874,0.649,1.308,58030,56.1,23.0
+Infineon,Germany,IDM,2020,Q2,7.494,1.539,1.041,55162,58.8,17.3
+Infineon,Germany,IDM,2020,Q3,8.091,1.724,1.273,58764,43.2,22.3
+Infineon,Germany,IDM,2020,Q4,8.689,1.095,1.453,59463,54.9,34.7
+Infineon,Germany,IDM,2021,Q1,7.329,0.645,1.136,57660,58.2,23.8
+Infineon,Germany,IDM,2021,Q2,8.075,0.76,0.875,59165,30.5,35.5
+Infineon,Germany,IDM,2021,Q3,8.783,1.571,0.95,55592,61.5,24.4
+Infineon,Germany,IDM,2021,Q4,9.443,2.008,1.875,59469,40.8,17.1
+Infineon,Germany,IDM,2022,Q1,7.768,1.083,1.481,55744,44.7,15.3
+Infineon,Germany,IDM,2022,Q2,8.531,1.242,0.901,55789,32.0,31.2
+Infineon,Germany,IDM,2022,Q3,9.188,1.973,1.263,56757,57.5,20.6
+Infineon,Germany,IDM,2022,Q4,9.944,2.136,1.006,60725,29.5,37.3
+Infineon,Germany,IDM,2023,Q1,8.478,0.766,1.317,60721,45.8,30.7
+Infineon,Germany,IDM,2023,Q2,9.226,1.549,1.462,60326,29.5,22.0
+Infineon,Germany,IDM,2023,Q3,10.111,2.154,1.911,57742,49.1,21.9
+Infineon,Germany,IDM,2023,Q4,10.781,1.396,1.707,55550,61.1,39.7
+Infineon,Germany,IDM,2024,Q1,8.483,1.046,1.539,59071,33.5,37.8
+Infineon,Germany,IDM,2024,Q2,9.33,1.821,1.819,59309,48.9,25.5
+Infineon,Germany,IDM,2024,Q3,10.064,2.196,1.158,58545,41.0,39.2
+Infineon,Germany,IDM,2024,Q4,10.752,2.128,1.977,57818,42.1,21.8
+STMicroelectronics,Switzerland,IDM,2015,Q1,0.401,0.088,0.08,50277,54.1,38.6
+STMicroelectronics,Switzerland,IDM,2015,Q2,0.398,0.057,0.045,52270,48.6,20.7
+STMicroelectronics,Switzerland,IDM,2015,Q3,0.487,0.085,0.079,49290,31.9,31.8
+STMicroelectronics,Switzerland,IDM,2015,Q4,0.568,0.087,0.105,50259,47.1,36.9
+STMicroelectronics,Switzerland,IDM,2016,Q1,0.368,0.031,0.065,50601,51.9,20.3
+STMicroelectronics,Switzerland,IDM,2016,Q2,0.444,0.044,0.045,49252,48.1,24.8
+STMicroelectronics,Switzerland,IDM,2016,Q3,0.539,0.069,0.082,51418,41.5,30.6
+STMicroelectronics,Switzerland,IDM,2016,Q4,0.526,0.106,0.103,48235,59.5,27.3
+STMicroelectronics,Switzerland,IDM,2017,Q1,0.362,0.079,0.054,49143,49.5,21.0
+STMicroelectronics,Switzerland,IDM,2017,Q2,0.504,0.053,0.068,51983,44.1,31.7
+STMicroelectronics,Switzerland,IDM,2017,Q3,0.479,0.05,0.057,47704,33.7,22.0
+STMicroelectronics,Switzerland,IDM,2017,Q4,0.562,0.061,0.077,50017,51.5,16.0
+STMicroelectronics,Switzerland,IDM,2018,Q1,0.479,0.044,0.09,52104,30.1,21.9
+STMicroelectronics,Switzerland,IDM,2018,Q2,0.555,0.107,0.097,48422,35.1,24.3
+STMicroelectronics,Switzerland,IDM,2018,Q3,0.655,0.086,0.096,51237,29.2,21.3
+STMicroelectronics,Switzerland,IDM,2018,Q4,0.562,0.101,0.107,50058,46.1,17.7
+STMicroelectronics,Switzerland,IDM,2019,Q1,0.408,0.046,0.052,49386,28.7,23.1
+STMicroelectronics,Switzerland,IDM,2019,Q2,0.547,0.053,0.103,50467,51.1,34.7
+STMicroelectronics,Switzerland,IDM,2019,Q3,0.574,0.086,0.062,50185,48.0,33.6
+STMicroelectronics,Switzerland,IDM,2019,Q4,0.624,0.075,0.085,50729,47.4,23.9
+STMicroelectronics,Switzerland,IDM,2020,Q1,0.569,0.064,0.063,48264,36.4,19.0
+STMicroelectronics,Switzerland,IDM,2020,Q2,0.626,0.066,0.08,48366,58.5,17.0
+STMicroelectronics,Switzerland,IDM,2020,Q3,0.546,0.119,0.061,49489,61.0,36.6
+STMicroelectronics,Switzerland,IDM,2020,Q4,0.757,0.147,0.095,48354,50.7,38.2
+STMicroelectronics,Switzerland,IDM,2021,Q1,0.764,0.091,0.135,48435,39.0,25.6
+STMicroelectronics,Switzerland,IDM,2021,Q2,0.663,0.064,0.107,48943,47.8,18.9
+STMicroelectronics,Switzerland,IDM,2021,Q3,0.809,0.119,0.124,47759,39.4,18.4
+STMicroelectronics,Switzerland,IDM,2021,Q4,0.919,0.106,0.155,51301,48.3,26.8
+STMicroelectronics,Switzerland,IDM,2022,Q1,0.625,0.131,0.114,52325,32.2,33.3
+STMicroelectronics,Switzerland,IDM,2022,Q2,0.727,0.154,0.086,47832,53.2,29.4
+STMicroelectronics,Switzerland,IDM,2022,Q3,0.837,0.16,0.101,48318,33.6,35.4
+STMicroelectronics,Switzerland,IDM,2022,Q4,0.914,0.158,0.139,49294,57.8,24.8
+STMicroelectronics,Switzerland,IDM,2023,Q1,0.825,0.11,0.121,49006,53.4,27.6
+STMicroelectronics,Switzerland,IDM,2023,Q2,0.845,0.113,0.13,52032,49.2,17.9
+STMicroelectronics,Switzerland,IDM,2023,Q3,0.887,0.188,0.144,49174,32.7,34.9
+STMicroelectronics,Switzerland,IDM,2023,Q4,0.999,0.205,0.179,48258,38.6,21.2
+STMicroelectronics,Switzerland,IDM,2024,Q1,1.0,0.203,0.134,51606,31.8,36.2
+STMicroelectronics,Switzerland,IDM,2024,Q2,1.028,0.101,0.144,51486,33.1,20.7
+STMicroelectronics,Switzerland,IDM,2024,Q3,1.14,0.194,0.193,50213,36.6,23.6
+STMicroelectronics,Switzerland,IDM,2024,Q4,1.225,0.129,0.234,50416,41.6,26.6
+NXP Semiconductors,Netherlands,Fabless/IDM,2015,Q1,4.522,0.682,0.729,32361,57.7,38.3
+NXP Semiconductors,Netherlands,Fabless/IDM,2015,Q2,5.083,1.063,0.868,32818,47.6,30.2
+NXP Semiconductors,Netherlands,Fabless/IDM,2015,Q3,5.44,0.758,0.945,35476,59.5,26.3
+NXP Semiconductors,Netherlands,Fabless/IDM,2015,Q4,5.953,0.809,0.628,33439,55.3,15.1
+NXP Semiconductors,Netherlands,Fabless/IDM,2016,Q1,5.037,0.782,0.967,33477,39.8,33.4
+NXP Semiconductors,Netherlands,Fabless/IDM,2016,Q2,5.468,0.784,0.67,33838,32.8,19.4
+NXP Semiconductors,Netherlands,Fabless/IDM,2016,Q3,5.878,1.223,0.801,34274,49.5,15.3
+NXP Semiconductors,Netherlands,Fabless/IDM,2016,Q4,6.473,1.119,0.763,35567,33.1,25.4
+NXP Semiconductors,Netherlands,Fabless/IDM,2017,Q1,6.284,0.562,1.1,33013,58.5,20.1
+NXP Semiconductors,Netherlands,Fabless/IDM,2017,Q2,6.98,0.623,1.239,33841,45.8,26.0
+NXP Semiconductors,Netherlands,Fabless/IDM,2017,Q3,7.367,1.003,1.149,32827,34.2,36.5
+NXP Semiconductors,Netherlands,Fabless/IDM,2017,Q4,7.986,0.942,1.313,33689,28.9,18.9
+NXP Semiconductors,Netherlands,Fabless/IDM,2018,Q1,7.029,0.589,0.859,33085,50.8,15.5
+NXP Semiconductors,Netherlands,Fabless/IDM,2018,Q2,7.68,0.726,1.382,32907,50.2,21.0
+NXP Semiconductors,Netherlands,Fabless/IDM,2018,Q3,8.239,1.492,1.529,35122,41.5,31.7
+NXP Semiconductors,Netherlands,Fabless/IDM,2018,Q4,8.867,0.964,1.147,35347,28.4,17.1
+NXP Semiconductors,Netherlands,Fabless/IDM,2019,Q1,7.615,1.058,1.441,35079,39.6,21.5
+NXP Semiconductors,Netherlands,Fabless/IDM,2019,Q2,8.441,0.992,1.371,33691,46.8,25.9
+NXP Semiconductors,Netherlands,Fabless/IDM,2019,Q3,8.985,1.089,1.751,34896,32.8,36.7
+NXP Semiconductors,Netherlands,Fabless/IDM,2019,Q4,9.82,1.885,1.4,32376,37.1,28.5
+NXP Semiconductors,Netherlands,Fabless/IDM,2020,Q1,8.21,0.817,1.506,35646,45.9,19.3
+NXP Semiconductors,Netherlands,Fabless/IDM,2020,Q2,9.067,1.071,0.923,35408,32.0,29.4
+NXP Semiconductors,Netherlands,Fabless/IDM,2020,Q3,9.802,1.678,1.794,33001,28.4,18.4
+NXP Semiconductors,Netherlands,Fabless/IDM,2020,Q4,10.449,2.153,1.958,34331,48.4,31.6
+NXP Semiconductors,Netherlands,Fabless/IDM,2021,Q1,7.961,1.215,0.833,32865,53.1,17.1
+NXP Semiconductors,Netherlands,Fabless/IDM,2021,Q2,8.683,1.168,1.119,33509,52.4,22.4
+NXP Semiconductors,Netherlands,Fabless/IDM,2021,Q3,9.513,1.515,1.404,34556,59.9,33.3
+NXP Semiconductors,Netherlands,Fabless/IDM,2021,Q4,10.244,0.893,1.533,34329,39.4,34.3
+NXP Semiconductors,Netherlands,Fabless/IDM,2022,Q1,7.934,1.399,1.138,33137,55.8,35.0
+NXP Semiconductors,Netherlands,Fabless/IDM,2022,Q2,8.745,1.55,1.112,34306,40.3,17.3
+NXP Semiconductors,Netherlands,Fabless/IDM,2022,Q3,9.375,0.993,1.446,35268,52.9,35.2
+NXP Semiconductors,Netherlands,Fabless/IDM,2022,Q4,10.131,1.745,1.714,35187,36.5,27.2
+NXP Semiconductors,Netherlands,Fabless/IDM,2023,Q1,8.785,0.925,1.377,35412,29.2,32.4
+NXP Semiconductors,Netherlands,Fabless/IDM,2023,Q2,9.595,2.072,1.866,33912,57.3,36.1
+NXP Semiconductors,Netherlands,Fabless/IDM,2023,Q3,10.36,1.292,1.895,32425,48.3,20.8
+NXP Semiconductors,Netherlands,Fabless/IDM,2023,Q4,11.116,2.017,1.184,33371,46.3,34.8
+NXP Semiconductors,Netherlands,Fabless/IDM,2024,Q1,10.201,2.081,1.648,33092,28.8,36.8
+NXP Semiconductors,Netherlands,Fabless/IDM,2024,Q2,10.998,0.913,2.062,34098,59.9,35.0
+NXP Semiconductors,Netherlands,Fabless/IDM,2024,Q3,11.969,1.762,1.948,35270,61.5,34.2
+NXP Semiconductors,Netherlands,Fabless/IDM,2024,Q4,12.988,1.799,1.846,34807,36.1,17.8
+ams-OSRAM,Austria,IDM,2015,Q1,1.611,0.182,0.168,20939,61.6,25.7
+ams-OSRAM,Austria,IDM,2015,Q2,1.892,0.209,0.369,22629,31.0,25.4
+ams-OSRAM,Austria,IDM,2015,Q3,1.916,0.389,0.373,21928,48.9,19.2
+ams-OSRAM,Austria,IDM,2015,Q4,2.125,0.351,0.321,21407,34.0,20.5
+ams-OSRAM,Austria,IDM,2016,Q1,1.873,0.242,0.198,23032,58.0,38.2
+ams-OSRAM,Austria,IDM,2016,Q2,1.982,0.435,0.233,21771,53.8,32.4
+ams-OSRAM,Austria,IDM,2016,Q3,2.198,0.245,0.269,22081,48.2,29.5
+ams-OSRAM,Austria,IDM,2016,Q4,2.33,0.216,0.437,21484,32.4,37.2
+ams-OSRAM,Austria,IDM,2017,Q1,2.108,0.331,0.229,21798,40.7,21.5
+ams-OSRAM,Austria,IDM,2017,Q2,2.238,0.204,0.273,22403,30.6,36.3
+ams-OSRAM,Austria,IDM,2017,Q3,2.516,0.376,0.373,22203,56.0,23.7
+ams-OSRAM,Austria,IDM,2017,Q4,2.648,0.311,0.497,22654,50.4,36.3
+ams-OSRAM,Austria,IDM,2018,Q1,2.465,0.486,0.418,22396,49.0,33.8
+ams-OSRAM,Austria,IDM,2018,Q2,2.703,0.276,0.508,22818,29.0,35.6
+ams-OSRAM,Austria,IDM,2018,Q3,2.871,0.529,0.333,22699,56.3,27.7
+ams-OSRAM,Austria,IDM,2018,Q4,3.07,0.248,0.395,22257,61.4,30.8
+ams-OSRAM,Austria,IDM,2019,Q1,2.684,0.418,0.478,21135,53.9,28.5
+ams-OSRAM,Austria,IDM,2019,Q2,2.997,0.505,0.579,21125,59.9,32.2
+ams-OSRAM,Austria,IDM,2019,Q3,3.266,0.292,0.425,22457,30.3,29.6
+ams-OSRAM,Austria,IDM,2019,Q4,3.561,0.308,0.666,23041,60.9,33.7
+ams-OSRAM,Austria,IDM,2020,Q1,2.738,0.228,0.28,21611,44.6,34.3
+ams-OSRAM,Austria,IDM,2020,Q2,2.941,0.517,0.425,21501,61.9,25.7
+ams-OSRAM,Austria,IDM,2020,Q3,3.153,0.603,0.534,21385,30.8,32.0
+ams-OSRAM,Austria,IDM,2020,Q4,3.453,0.593,0.44,22991,33.1,25.8
+ams-OSRAM,Austria,IDM,2021,Q1,2.951,0.5,0.412,21503,61.5,25.2
+ams-OSRAM,Austria,IDM,2021,Q2,3.172,0.348,0.327,22333,40.5,36.6
+ams-OSRAM,Austria,IDM,2021,Q3,3.467,0.507,0.682,21308,57.5,34.4
+ams-OSRAM,Austria,IDM,2021,Q4,3.743,0.698,0.609,21188,29.1,38.0
+ams-OSRAM,Austria,IDM,2022,Q1,3.293,0.485,0.368,21175,51.3,25.8
+ams-OSRAM,Austria,IDM,2022,Q2,3.549,0.384,0.529,21041,47.8,21.7
+ams-OSRAM,Austria,IDM,2022,Q3,3.786,0.544,0.383,21059,41.3,27.0
+ams-OSRAM,Austria,IDM,2022,Q4,4.162,0.683,0.538,22428,57.2,34.5
+ams-OSRAM,Austria,IDM,2023,Q1,3.456,0.327,0.429,23070,32.8,27.5
+ams-OSRAM,Austria,IDM,2023,Q2,3.877,0.614,0.391,21618,45.6,17.2
+ams-OSRAM,Austria,IDM,2023,Q3,4.162,0.537,0.43,21072,41.5,18.3
+ams-OSRAM,Austria,IDM,2023,Q4,4.525,0.869,0.543,21268,31.6,30.9
+ams-OSRAM,Austria,IDM,2024,Q1,3.988,0.805,0.684,22663,39.5,35.4
+ams-OSRAM,Austria,IDM,2024,Q2,4.27,0.389,0.809,22104,55.8,26.3
+ams-OSRAM,Austria,IDM,2024,Q3,4.626,0.844,0.5,21032,36.4,19.0
+ams-OSRAM,Austria,IDM,2024,Q4,5.069,1.024,0.618,23046,39.5,19.6
+Bosch Semiconductors,Germany,IDM,2015,Q1,3.88,0.612,0.667,3891,61.9,39.4
+Bosch Semiconductors,Germany,IDM,2015,Q2,4.059,0.711,0.435,3812,36.8,26.6
+Bosch Semiconductors,Germany,IDM,2015,Q3,4.487,0.904,0.775,4097,42.5,23.6
+Bosch Semiconductors,Germany,IDM,2015,Q4,4.723,0.857,0.702,4149,58.6,25.5
+Bosch Semiconductors,Germany,IDM,2016,Q1,4.56,0.947,0.552,4049,49.5,33.3
+Bosch Semiconductors,Germany,IDM,2016,Q2,4.86,0.478,0.834,4163,34.1,20.9
+Bosch Semiconductors,Germany,IDM,2016,Q3,5.349,0.613,1.001,3978,45.5,24.0
+Bosch Semiconductors,Germany,IDM,2016,Q4,5.821,0.949,0.677,3956,61.0,21.5
+Bosch Semiconductors,Germany,IDM,2017,Q1,4.596,0.865,0.52,4187,43.4,20.9
+Bosch Semiconductors,Germany,IDM,2017,Q2,4.846,0.95,0.693,3899,49.0,32.7
+Bosch Semiconductors,Germany,IDM,2017,Q3,5.376,0.556,0.628,3814,53.0,31.6
+Bosch Semiconductors,Germany,IDM,2017,Q4,5.836,1.125,0.925,4147,35.0,17.8
+Bosch Semiconductors,Germany,IDM,2018,Q1,4.873,0.752,0.944,3815,32.2,26.3
+Bosch Semiconductors,Germany,IDM,2018,Q2,5.318,1.121,0.7,4002,29.4,18.7
+Bosch Semiconductors,Germany,IDM,2018,Q3,5.809,0.835,0.88,3995,50.7,18.5
+Bosch Semiconductors,Germany,IDM,2018,Q4,6.224,0.524,0.814,4081,34.9,31.8
+Bosch Semiconductors,Germany,IDM,2019,Q1,5.18,1.044,0.61,4077,56.5,38.6
+Bosch Semiconductors,Germany,IDM,2019,Q2,5.545,0.923,1.036,4028,29.0,38.3
+Bosch Semiconductors,Germany,IDM,2019,Q3,6.109,1.078,1.024,3886,50.4,24.8
+Bosch Semiconductors,Germany,IDM,2019,Q4,6.432,1.107,1.286,3819,61.2,25.2
+Bosch Semiconductors,Germany,IDM,2020,Q1,5.597,0.892,0.973,4151,41.7,23.2
+Bosch Semiconductors,Germany,IDM,2020,Q2,6.11,1.06,1.105,4104,55.1,25.9
+Bosch Semiconductors,Germany,IDM,2020,Q3,6.589,1.029,0.663,3929,40.5,24.9
+Bosch Semiconductors,Germany,IDM,2020,Q4,7.11,1.261,0.987,3979,36.1,24.3
+Bosch Semiconductors,Germany,IDM,2021,Q1,6.628,1.105,0.97,3951,57.4,28.0
+Bosch Semiconductors,Germany,IDM,2021,Q2,7.153,0.914,0.987,3959,47.7,28.3
+Bosch Semiconductors,Germany,IDM,2021,Q3,7.773,1.283,1.372,4125,52.4,38.9
+Bosch Semiconductors,Germany,IDM,2021,Q4,8.359,1.754,0.886,4173,40.0,17.5
+Bosch Semiconductors,Germany,IDM,2022,Q1,7.174,0.86,0.938,4121,46.3,22.8
+Bosch Semiconductors,Germany,IDM,2022,Q2,7.914,1.309,1.358,3909,42.1,18.0
+Bosch Semiconductors,Germany,IDM,2022,Q3,8.606,0.907,1.313,4083,31.6,29.2
+Bosch Semiconductors,Germany,IDM,2022,Q4,9.19,1.065,1.804,3993,55.4,28.8
+Bosch Semiconductors,Germany,IDM,2023,Q1,7.873,1.678,1.261,4127,58.1,20.7
+Bosch Semiconductors,Germany,IDM,2023,Q2,8.637,1.188,1.589,4160,40.0,20.9
+Bosch Semiconductors,Germany,IDM,2023,Q3,9.264,1.753,1.181,4129,42.4,31.7
+Bosch Semiconductors,Germany,IDM,2023,Q4,10.059,1.441,1.596,3867,53.1,36.6
+Bosch Semiconductors,Germany,IDM,2024,Q1,8.146,0.679,1.338,4042,46.6,20.8
+Bosch Semiconductors,Germany,IDM,2024,Q2,8.89,1.198,1.417,3998,61.6,18.4
+Bosch Semiconductors,Germany,IDM,2024,Q3,9.598,1.343,1.649,4076,61.7,18.2
+Bosch Semiconductors,Germany,IDM,2024,Q4,10.461,0.989,1.804,4031,37.3,17.0
+Elmos,Germany,IDM,2015,Q1,0.449,0.058,0.048,1903,30.3,35.0
+Elmos,Germany,IDM,2015,Q2,0.54,0.11,0.089,1906,39.0,23.3
+Elmos,Germany,IDM,2015,Q3,0.494,0.086,0.099,1930,47.0,33.3
+Elmos,Germany,IDM,2015,Q4,0.581,0.092,0.114,1838,51.5,20.0
+Elmos,Germany,IDM,2016,Q1,0.475,0.068,0.083,1871,50.6,34.9
+Elmos,Germany,IDM,2016,Q2,0.573,0.12,0.071,1880,33.2,39.8
+Elmos,Germany,IDM,2016,Q3,0.62,0.123,0.094,1923,31.0,33.9
+Elmos,Germany,IDM,2016,Q4,0.702,0.069,0.128,1953,52.1,15.9
+Elmos,Germany,IDM,2017,Q1,0.485,0.063,0.053,1983,46.8,22.6
+Elmos,Germany,IDM,2017,Q2,0.522,0.086,0.079,1979,44.9,39.8
+Elmos,Germany,IDM,2017,Q3,0.518,0.103,0.063,1981,32.0,35.4
+Elmos,Germany,IDM,2017,Q4,0.72,0.145,0.13,1955,38.4,17.0
+Elmos,Germany,IDM,2018,Q1,0.503,0.089,0.068,1990,49.8,35.6
+Elmos,Germany,IDM,2018,Q2,0.596,0.059,0.111,1980,44.6,30.2
+Elmos,Germany,IDM,2018,Q3,0.632,0.095,0.088,1832,40.5,16.7
+Elmos,Germany,IDM,2018,Q4,0.743,0.062,0.084,1987,46.7,39.1
+Elmos,Germany,IDM,2019,Q1,0.514,0.078,0.074,1825,49.8,20.4
+Elmos,Germany,IDM,2019,Q2,0.673,0.068,0.071,1953,43.6,16.5
+Elmos,Germany,IDM,2019,Q3,0.707,0.155,0.075,1937,61.4,21.0
+Elmos,Germany,IDM,2019,Q4,0.665,0.118,0.071,1901,61.9,35.3
+Elmos,Germany,IDM,2020,Q1,0.504,0.084,0.077,1885,32.4,37.2
+Elmos,Germany,IDM,2020,Q2,0.679,0.097,0.081,1874,42.1,35.7
+Elmos,Germany,IDM,2020,Q3,0.73,0.06,0.103,1896,28.7,21.5
+Elmos,Germany,IDM,2020,Q4,0.777,0.145,0.088,1906,35.3,15.3
+Elmos,Germany,IDM,2021,Q1,0.591,0.093,0.086,1965,31.3,27.2
+Elmos,Germany,IDM,2021,Q2,0.624,0.114,0.092,1876,41.4,26.5
+Elmos,Germany,IDM,2021,Q3,0.656,0.125,0.124,1986,54.8,22.9
+Elmos,Germany,IDM,2021,Q4,0.724,0.084,0.133,1812,58.7,26.5
+Elmos,Germany,IDM,2022,Q1,0.775,0.159,0.127,1921,30.3,28.0
+Elmos,Germany,IDM,2022,Q2,0.829,0.084,0.144,1902,51.1,16.0
+Elmos,Germany,IDM,2022,Q3,0.845,0.076,0.091,1807,60.5,33.4
+Elmos,Germany,IDM,2022,Q4,0.874,0.113,0.113,1871,54.3,31.5
+Elmos,Germany,IDM,2023,Q1,0.72,0.068,0.12,1950,37.0,15.5
+Elmos,Germany,IDM,2023,Q2,0.859,0.144,0.119,1844,32.1,30.4
+Elmos,Germany,IDM,2023,Q3,0.839,0.158,0.138,1905,29.4,39.2
+Elmos,Germany,IDM,2023,Q4,0.912,0.198,0.146,1915,53.4,35.3
+Elmos,Germany,IDM,2024,Q1,0.8,0.102,0.154,1847,40.7,25.8
+Elmos,Germany,IDM,2024,Q2,0.937,0.133,0.151,1984,36.2,18.0
+Elmos,Germany,IDM,2024,Q3,1.006,0.171,0.129,1960,57.3,36.2
+Elmos,Germany,IDM,2024,Q4,1.064,0.222,0.133,1948,43.7,36.0
+Dialog Semiconductor,Germany,Fabless,2015,Q1,3.681,0.386,0.569,2411,59.9,16.1
+Dialog Semiconductor,Germany,Fabless,2015,Q2,3.947,0.717,0.717,2234,45.2,36.0
+Dialog Semiconductor,Germany,Fabless,2015,Q3,4.277,0.781,0.66,2320,45.3,22.4
+Dialog Semiconductor,Germany,Fabless,2015,Q4,4.701,0.951,0.769,2360,33.4,26.5
+Dialog Semiconductor,Germany,Fabless,2016,Q1,4.038,0.775,0.486,2312,52.9,30.4
+Dialog Semiconductor,Germany,Fabless,2016,Q2,4.374,0.465,0.593,2365,46.8,15.1
+Dialog Semiconductor,Germany,Fabless,2016,Q3,4.745,1.016,0.649,2260,33.1,22.6
+Dialog Semiconductor,Germany,Fabless,2016,Q4,5.185,1.051,1.035,2269,43.3,33.1
+Dialog Semiconductor,Germany,Fabless,2017,Q1,4.473,0.603,0.632,2344,28.1,30.5
+Dialog Semiconductor,Germany,Fabless,2017,Q2,4.887,0.455,0.776,2295,49.8,16.6
+Dialog Semiconductor,Germany,Fabless,2017,Q3,5.203,0.839,0.812,2313,48.5,31.9
+Dialog Semiconductor,Germany,Fabless,2017,Q4,5.602,1.095,0.839,2202,30.0,23.4
+Dialog Semiconductor,Germany,Fabless,2018,Q1,5.035,0.959,0.764,2286,33.0,23.2
+Dialog Semiconductor,Germany,Fabless,2018,Q2,5.503,0.775,0.599,2235,48.3,33.4
+Dialog Semiconductor,Germany,Fabless,2018,Q3,5.858,0.99,1.046,2212,41.9,36.0
+Dialog Semiconductor,Germany,Fabless,2018,Q4,6.457,0.864,1.015,2320,34.3,24.1
+Dialog Semiconductor,Germany,Fabless,2019,Q1,5.354,0.652,1.039,2244,42.6,36.8
+Dialog Semiconductor,Germany,Fabless,2019,Q2,5.919,1.139,0.863,2296,32.5,17.0
+Dialog Semiconductor,Germany,Fabless,2019,Q3,6.452,1.174,0.966,2285,52.8,34.1
+Dialog Semiconductor,Germany,Fabless,2019,Q4,6.945,0.687,1.216,2336,60.5,16.7
+Dialog Semiconductor,Germany,Fabless,2020,Q1,5.515,0.643,0.688,2393,36.5,21.8
+Dialog Semiconductor,Germany,Fabless,2020,Q2,6.011,1.12,0.871,2363,30.2,27.2
+Dialog Semiconductor,Germany,Fabless,2020,Q3,6.402,0.823,1.216,2190,50.6,39.1
+Dialog Semiconductor,Germany,Fabless,2020,Q4,7.069,1.12,1.369,2197,42.2,21.5
+Dialog Semiconductor,Germany,Fabless,2021,Q1,6.162,0.664,0.965,2291,61.0,30.2
+Dialog Semiconductor,Germany,Fabless,2021,Q2,6.75,0.683,0.827,2242,56.9,29.0
+Dialog Semiconductor,Germany,Fabless,2021,Q3,7.34,1.125,0.818,2382,52.6,16.7
+Dialog Semiconductor,Germany,Fabless,2021,Q4,7.941,0.726,1.158,2296,33.6,38.6
+Dialog Semiconductor,Germany,Fabless,2022,Q1,7.421,1.074,1.048,2334,46.5,16.6
+Dialog Semiconductor,Germany,Fabless,2022,Q2,8.117,1.232,1.466,2290,29.8,34.7
+Dialog Semiconductor,Germany,Fabless,2022,Q3,8.712,0.898,1.159,2359,45.7,20.1
+Dialog Semiconductor,Germany,Fabless,2022,Q4,9.377,1.903,1.762,2385,36.1,26.3
+Dialog Semiconductor,Germany,Fabless,2023,Q1,8.379,1.302,1.255,2209,50.3,35.6
+Dialog Semiconductor,Germany,Fabless,2023,Q2,9.21,1.98,1.109,2305,37.8,34.8
+Dialog Semiconductor,Germany,Fabless,2023,Q3,9.878,1.589,1.615,2368,41.5,37.9
+Dialog Semiconductor,Germany,Fabless,2023,Q4,10.608,1.882,1.902,2257,57.1,37.7
+Dialog Semiconductor,Germany,Fabless,2024,Q1,9.096,0.962,1.723,2335,33.2,26.0
+Dialog Semiconductor,Germany,Fabless,2024,Q2,9.921,1.648,1.075,2387,55.3,27.6
+Dialog Semiconductor,Germany,Fabless,2024,Q3,10.765,2.344,1.796,2330,33.6,37.0
+Dialog Semiconductor,Germany,Fabless,2024,Q4,11.62,1.625,1.351,2187,47.0,28.2
+Soitec,France,Materials,2015,Q1,3.327,0.666,0.605,1706,52.1,22.9
+Soitec,France,Materials,2015,Q2,3.663,0.529,0.497,1699,56.2,23.4
+Soitec,France,Materials,2015,Q3,3.891,0.406,0.666,1755,31.4,21.0
+Soitec,France,Materials,2015,Q4,4.177,0.598,0.73,1725,49.1,23.8
+Soitec,France,Materials,2016,Q1,3.373,0.732,0.551,1636,51.0,23.1
+Soitec,France,Materials,2016,Q2,3.747,0.66,0.401,1644,57.1,20.7
+Soitec,France,Materials,2016,Q3,3.967,0.674,0.672,1702,38.4,20.3
+Soitec,France,Materials,2016,Q4,4.339,0.367,0.566,1726,59.9,36.8
+Soitec,France,Materials,2017,Q1,3.829,0.663,0.483,1769,50.8,29.0
+Soitec,France,Materials,2017,Q2,4.134,0.597,0.771,1707,40.9,39.4
+Soitec,France,Materials,2017,Q3,4.437,0.424,0.631,1622,53.2,38.0
+Soitec,France,Materials,2017,Q4,4.866,0.588,0.93,1743,55.4,15.5
+Soitec,France,Materials,2018,Q1,4.044,0.483,0.757,1634,51.9,28.5
+Soitec,France,Materials,2018,Q2,4.337,0.406,0.539,1617,43.9,22.5
+Soitec,France,Materials,2018,Q3,4.647,0.567,0.81,1623,58.7,36.3
+Soitec,France,Materials,2018,Q4,5.13,0.89,0.817,1766,34.3,17.0
+Soitec,France,Materials,2019,Q1,4.464,0.379,0.707,1784,57.1,28.0
+Soitec,France,Materials,2019,Q2,4.859,0.453,0.928,1728,56.2,37.0
+Soitec,France,Materials,2019,Q3,5.326,0.852,0.808,1688,38.8,25.9
+Soitec,France,Materials,2019,Q4,5.748,1.178,0.83,1718,49.5,29.8
+Soitec,France,Materials,2020,Q1,5.176,0.785,0.572,1680,44.6,31.3
+Soitec,France,Materials,2020,Q2,5.741,1.223,0.919,1741,45.2,30.9
+Soitec,France,Materials,2020,Q3,6.172,0.806,0.909,1622,32.8,21.9
+Soitec,France,Materials,2020,Q4,6.643,1.435,0.884,1696,34.7,30.3
+Soitec,France,Materials,2021,Q1,5.331,0.812,0.536,1616,35.4,15.9
+Soitec,France,Materials,2021,Q2,5.836,1.123,0.917,1702,38.0,38.3
+Soitec,France,Materials,2021,Q3,6.302,0.854,0.685,1719,31.9,23.6
+Soitec,France,Materials,2021,Q4,6.881,1.026,1.171,1783,32.5,21.9
+Soitec,France,Materials,2022,Q1,5.731,0.788,1.093,1736,48.7,22.7
+Soitec,France,Materials,2022,Q2,6.235,1.218,1.219,1754,28.1,30.9
+Soitec,France,Materials,2022,Q3,6.862,1.209,0.765,1680,43.5,24.2
+Soitec,France,Materials,2022,Q4,7.351,0.713,1.043,1742,30.4,17.0
+Soitec,France,Materials,2023,Q1,6.434,1.117,1.08,1676,48.2,15.3
+Soitec,France,Materials,2023,Q2,7.063,1.171,1.323,1738,32.1,37.6
+Soitec,France,Materials,2023,Q3,7.625,0.681,1.17,1639,28.4,25.6
+Soitec,France,Materials,2023,Q4,8.193,1.317,0.855,1635,47.0,23.6
+Soitec,France,Materials,2024,Q1,6.273,1.244,1.062,1688,50.9,21.9
+Soitec,France,Materials,2024,Q2,6.861,0.843,1.227,1690,55.1,35.6
+Soitec,France,Materials,2024,Q3,7.272,1.174,0.997,1717,52.0,32.2
+Soitec,France,Materials,2024,Q4,7.895,1.046,0.921,1688,32.8,37.3
+Melexis,Belgium,Fabless,2015,Q1,1.916,0.245,0.205,1684,38.6,31.9
+Melexis,Belgium,Fabless,2015,Q2,1.933,0.214,0.384,1692,51.4,18.5
+Melexis,Belgium,Fabless,2015,Q3,2.246,0.332,0.231,1700,60.8,24.6
+Melexis,Belgium,Fabless,2015,Q4,2.295,0.191,0.403,1692,37.8,37.5
+Melexis,Belgium,Fabless,2016,Q1,1.989,0.327,0.363,1782,37.8,39.0
+Melexis,Belgium,Fabless,2016,Q2,2.115,0.285,0.293,1672,46.4,18.9
+Melexis,Belgium,Fabless,2016,Q3,2.396,0.447,0.439,1689,38.3,21.5
+Melexis,Belgium,Fabless,2016,Q4,2.599,0.279,0.275,1673,37.2,39.2
+Melexis,Belgium,Fabless,2017,Q1,1.916,0.309,0.218,1690,49.3,27.2
+Melexis,Belgium,Fabless,2017,Q2,2.064,0.33,0.335,1649,41.4,16.0
+Melexis,Belgium,Fabless,2017,Q3,2.265,0.332,0.349,1653,60.8,37.7
+Melexis,Belgium,Fabless,2017,Q4,2.404,0.485,0.272,1749,32.2,34.9
+Melexis,Belgium,Fabless,2018,Q1,2.259,0.479,0.26,1693,61.4,27.1
+Melexis,Belgium,Fabless,2018,Q2,2.412,0.485,0.383,1678,37.7,20.1
+Melexis,Belgium,Fabless,2018,Q3,2.604,0.395,0.389,1713,57.4,39.5
+Melexis,Belgium,Fabless,2018,Q4,2.905,0.398,0.531,1744,47.5,38.9
+Melexis,Belgium,Fabless,2019,Q1,2.373,0.474,0.342,1758,58.4,16.6
+Melexis,Belgium,Fabless,2019,Q2,2.59,0.392,0.421,1772,28.6,26.9
+Melexis,Belgium,Fabless,2019,Q3,2.863,0.505,0.493,1732,32.6,22.5
+Melexis,Belgium,Fabless,2019,Q4,3.086,0.367,0.374,1777,28.3,39.9
+Melexis,Belgium,Fabless,2020,Q1,2.542,0.308,0.258,1740,56.4,33.5
+Melexis,Belgium,Fabless,2020,Q2,2.747,0.275,0.482,1745,50.4,34.2
+Melexis,Belgium,Fabless,2020,Q3,2.966,0.274,0.441,1628,41.9,25.2
+Melexis,Belgium,Fabless,2020,Q4,3.228,0.288,0.435,1633,55.5,38.7
+Melexis,Belgium,Fabless,2021,Q1,2.421,0.22,0.363,1750,52.0,16.3
+Melexis,Belgium,Fabless,2021,Q2,2.622,0.318,0.323,1662,55.3,38.2
+Melexis,Belgium,Fabless,2021,Q3,2.814,0.385,0.536,1669,44.2,20.7
+Melexis,Belgium,Fabless,2021,Q4,3.072,0.505,0.417,1725,32.2,37.2
+Melexis,Belgium,Fabless,2022,Q1,2.456,0.398,0.399,1627,51.2,21.0
+Melexis,Belgium,Fabless,2022,Q2,2.853,0.513,0.52,1751,46.8,28.0
+Melexis,Belgium,Fabless,2022,Q3,3.101,0.366,0.464,1663,32.6,30.7
+Melexis,Belgium,Fabless,2022,Q4,3.292,0.288,0.576,1668,28.0,27.8
+Melexis,Belgium,Fabless,2023,Q1,2.772,0.547,0.278,1656,53.2,22.9
+Melexis,Belgium,Fabless,2023,Q2,3.002,0.354,0.553,1668,54.8,37.3
+Melexis,Belgium,Fabless,2023,Q3,3.228,0.454,0.617,1679,60.8,17.2
+Melexis,Belgium,Fabless,2023,Q4,3.515,0.472,0.574,1734,28.1,19.2
+Melexis,Belgium,Fabless,2024,Q1,3.362,0.724,0.592,1776,51.9,22.5
+Melexis,Belgium,Fabless,2024,Q2,3.677,0.348,0.655,1724,29.6,24.0
+Melexis,Belgium,Fabless,2024,Q3,3.917,0.551,0.571,1650,40.5,24.2
+Melexis,Belgium,Fabless,2024,Q4,4.248,0.371,0.751,1685,56.0,36.3
+Microchip (EU ops),Ireland,IDM,2015,Q1,1.184,0.241,0.144,3562,48.7,22.4
+Microchip (EU ops),Ireland,IDM,2015,Q2,1.195,0.219,0.157,3550,41.4,32.8
+Microchip (EU ops),Ireland,IDM,2015,Q3,1.229,0.133,0.232,3425,40.5,16.5
+Microchip (EU ops),Ireland,IDM,2015,Q4,1.374,0.161,0.252,3330,40.9,23.4
+Microchip (EU ops),Ireland,IDM,2016,Q1,1.089,0.149,0.167,3533,28.3,26.6
+Microchip (EU ops),Ireland,IDM,2016,Q2,1.068,0.23,0.162,3562,38.6,34.3
+Microchip (EU ops),Ireland,IDM,2016,Q3,1.306,0.283,0.147,3330,54.2,35.2
+Microchip (EU ops),Ireland,IDM,2016,Q4,1.477,0.143,0.187,3331,38.0,34.3
+Microchip (EU ops),Ireland,IDM,2017,Q1,1.058,0.14,0.106,3429,50.0,39.4
+Microchip (EU ops),Ireland,IDM,2017,Q2,1.149,0.217,0.168,3464,38.3,16.6
+Microchip (EU ops),Ireland,IDM,2017,Q3,1.247,0.14,0.155,3494,53.4,26.8
+Microchip (EU ops),Ireland,IDM,2017,Q4,1.331,0.286,0.143,3452,35.7,19.9
+Microchip (EU ops),Ireland,IDM,2018,Q1,1.16,0.22,0.183,3376,55.6,30.9
+Microchip (EU ops),Ireland,IDM,2018,Q2,1.197,0.161,0.2,3415,39.7,37.9
+Microchip (EU ops),Ireland,IDM,2018,Q3,1.338,0.274,0.228,3346,33.0,15.2
+Microchip (EU ops),Ireland,IDM,2018,Q4,1.363,0.229,0.197,3371,60.6,28.2
+Microchip (EU ops),Ireland,IDM,2019,Q1,1.154,0.202,0.124,3421,55.4,26.5
+Microchip (EU ops),Ireland,IDM,2019,Q2,1.237,0.107,0.144,3480,35.1,16.2
+Microchip (EU ops),Ireland,IDM,2019,Q3,1.536,0.304,0.304,3602,57.0,21.0
+Microchip (EU ops),Ireland,IDM,2019,Q4,1.492,0.211,0.238,3350,49.2,39.5
+Microchip (EU ops),Ireland,IDM,2020,Q1,1.395,0.289,0.271,3661,45.7,39.4
+Microchip (EU ops),Ireland,IDM,2020,Q2,1.463,0.272,0.17,3491,52.4,21.2
+Microchip (EU ops),Ireland,IDM,2020,Q3,1.686,0.173,0.264,3595,45.0,15.3
+Microchip (EU ops),Ireland,IDM,2020,Q4,1.8,0.146,0.244,3649,35.8,30.9
+Microchip (EU ops),Ireland,IDM,2021,Q1,1.366,0.271,0.236,3358,42.6,15.7
+Microchip (EU ops),Ireland,IDM,2021,Q2,1.654,0.16,0.213,3464,59.3,39.8
+Microchip (EU ops),Ireland,IDM,2021,Q3,1.666,0.144,0.293,3455,41.3,33.9
+Microchip (EU ops),Ireland,IDM,2021,Q4,1.714,0.326,0.214,3522,40.2,31.4
+Microchip (EU ops),Ireland,IDM,2022,Q1,1.584,0.33,0.175,3502,35.5,16.0
+Microchip (EU ops),Ireland,IDM,2022,Q2,1.737,0.148,0.204,3628,37.6,38.8
+Microchip (EU ops),Ireland,IDM,2022,Q3,1.837,0.296,0.279,3590,37.6,23.8
+Microchip (EU ops),Ireland,IDM,2022,Q4,2.161,0.443,0.421,3637,42.3,34.5
+Microchip (EU ops),Ireland,IDM,2023,Q1,1.541,0.167,0.245,3390,39.3,36.4
+Microchip (EU ops),Ireland,IDM,2023,Q2,1.74,0.337,0.319,3441,51.6,34.3
+Microchip (EU ops),Ireland,IDM,2023,Q3,2.036,0.349,0.234,3631,46.3,22.1
+Microchip (EU ops),Ireland,IDM,2023,Q4,2.157,0.211,0.381,3325,42.2,28.1
+Microchip (EU ops),Ireland,IDM,2024,Q1,1.806,0.221,0.222,3325,52.8,39.2
+Microchip (EU ops),Ireland,IDM,2024,Q2,1.959,0.218,0.326,3584,56.8,25.6
+Microchip (EU ops),Ireland,IDM,2024,Q3,2.125,0.382,0.386,3388,40.6,37.5
+Microchip (EU ops),Ireland,IDM,2024,Q4,2.286,0.441,0.454,3588,41.4,29.8
+Intel Ireland,Ireland,IDM/Foundry,2015,Q1,3.156,0.566,0.368,5140,47.8,38.8
+Intel Ireland,Ireland,IDM/Foundry,2015,Q2,3.408,0.614,0.599,4801,45.5,27.7
+Intel Ireland,Ireland,IDM/Foundry,2015,Q3,3.817,0.503,0.738,5163,51.7,32.9
+Intel Ireland,Ireland,IDM/Foundry,2015,Q4,4.109,0.728,0.71,5180,37.3,35.2
+Intel Ireland,Ireland,IDM/Foundry,2016,Q1,3.41,0.433,0.675,5178,51.8,33.2
+Intel Ireland,Ireland,IDM/Foundry,2016,Q2,3.696,0.587,0.72,4998,40.9,19.1
+Intel Ireland,Ireland,IDM/Foundry,2016,Q3,4.098,0.548,0.42,5169,28.4,32.6
+Intel Ireland,Ireland,IDM/Foundry,2016,Q4,4.418,0.954,0.635,4867,52.0,35.4
+Intel Ireland,Ireland,IDM/Foundry,2017,Q1,3.819,0.333,0.575,5109,57.3,19.5
+Intel Ireland,Ireland,IDM/Foundry,2017,Q2,4.175,0.566,0.472,5182,33.3,22.7
+Intel Ireland,Ireland,IDM/Foundry,2017,Q3,4.58,0.552,0.857,5086,55.1,21.3
+Intel Ireland,Ireland,IDM/Foundry,2017,Q4,4.913,0.966,0.936,4756,50.9,16.3
+Intel Ireland,Ireland,IDM/Foundry,2018,Q1,4.476,0.55,0.606,5060,39.4,33.3
+Intel Ireland,Ireland,IDM/Foundry,2018,Q2,5.0,0.683,0.534,5141,37.7,25.8
+Intel Ireland,Ireland,IDM/Foundry,2018,Q3,5.339,0.469,0.734,5222,49.8,31.8
+Intel Ireland,Ireland,IDM/Foundry,2018,Q4,5.871,0.989,0.704,4959,53.5,17.5
+Intel Ireland,Ireland,IDM/Foundry,2019,Q1,4.618,0.649,0.915,4783,45.6,19.5
+Intel Ireland,Ireland,IDM/Foundry,2019,Q2,5.166,0.923,0.735,4923,41.5,21.6
+Intel Ireland,Ireland,IDM/Foundry,2019,Q3,5.483,0.596,0.813,4884,37.8,31.4
+Intel Ireland,Ireland,IDM/Foundry,2019,Q4,5.943,0.539,0.639,5225,38.1,17.3
+Intel Ireland,Ireland,IDM/Foundry,2020,Q1,5.234,0.894,0.663,4757,60.8,21.3
+Intel Ireland,Ireland,IDM/Foundry,2020,Q2,5.685,0.993,0.97,5055,38.6,21.8
+Intel Ireland,Ireland,IDM/Foundry,2020,Q3,6.137,1.304,0.679,4827,60.1,33.4
+Intel Ireland,Ireland,IDM/Foundry,2020,Q4,6.568,1.337,0.79,5043,51.8,32.0
+Intel Ireland,Ireland,IDM/Foundry,2021,Q1,5.489,0.887,0.688,4975,60.6,25.0
+Intel Ireland,Ireland,IDM/Foundry,2021,Q2,5.971,1.04,1.18,4800,28.3,25.8
+Intel Ireland,Ireland,IDM/Foundry,2021,Q3,6.51,0.605,1.138,5207,42.8,21.5
+Intel Ireland,Ireland,IDM/Foundry,2021,Q4,7.072,0.575,1.124,5056,49.7,21.1
+Intel Ireland,Ireland,IDM/Foundry,2022,Q1,5.743,0.62,1.078,5119,28.5,21.2
+Intel Ireland,Ireland,IDM/Foundry,2022,Q2,6.306,0.694,0.801,4873,30.1,26.5
+Intel Ireland,Ireland,IDM/Foundry,2022,Q3,6.851,1.193,0.741,5225,56.5,35.1
+Intel Ireland,Ireland,IDM/Foundry,2022,Q4,7.416,1.448,1.433,5022,34.8,30.4
+Intel Ireland,Ireland,IDM/Foundry,2023,Q1,6.575,1.006,0.703,4935,59.3,29.6
+Intel Ireland,Ireland,IDM/Foundry,2023,Q2,7.038,0.926,1.334,5083,54.8,26.4
+Intel Ireland,Ireland,IDM/Foundry,2023,Q3,7.732,1.301,0.965,5102,42.5,26.1
+Intel Ireland,Ireland,IDM/Foundry,2023,Q4,8.338,0.742,1.521,4896,43.1,15.5
+Intel Ireland,Ireland,IDM/Foundry,2024,Q1,7.126,0.626,1.063,5213,31.6,34.1
+Intel Ireland,Ireland,IDM/Foundry,2024,Q2,7.677,1.054,1.271,4880,33.4,19.0
+Intel Ireland,Ireland,IDM/Foundry,2024,Q3,8.46,1.641,1.426,4805,37.8,22.7
+Intel Ireland,Ireland,IDM/Foundry,2024,Q4,9.085,1.045,1.376,5017,40.1,23.8
+TSMC Dresden,Germany,Foundry,2015,Q1,3.861,0.803,0.754,1965,40.1,27.6
+TSMC Dresden,Germany,Foundry,2015,Q2,4.146,0.653,0.623,1938,57.2,31.9
+TSMC Dresden,Germany,Foundry,2015,Q3,4.461,0.88,0.829,2049,42.9,30.3
+TSMC Dresden,Germany,Foundry,2015,Q4,4.874,0.512,0.826,1945,32.0,19.1
+TSMC Dresden,Germany,Foundry,2016,Q1,3.909,0.401,0.424,1903,33.6,37.3
+TSMC Dresden,Germany,Foundry,2016,Q2,4.346,0.495,0.589,1921,35.6,28.0
+TSMC Dresden,Germany,Foundry,2016,Q3,4.543,0.4,0.632,1946,35.5,39.0
+TSMC Dresden,Germany,Foundry,2016,Q4,4.998,0.831,0.778,1983,42.6,28.5
+TSMC Dresden,Germany,Foundry,2017,Q1,4.523,0.471,0.679,1982,57.6,30.8
+TSMC Dresden,Germany,Foundry,2017,Q2,4.826,0.795,0.539,1967,32.9,32.3
+TSMC Dresden,Germany,Foundry,2017,Q3,5.288,0.576,0.736,2079,34.9,27.7
+TSMC Dresden,Germany,Foundry,2017,Q4,5.675,1.084,0.607,1994,47.1,30.7
+TSMC Dresden,Germany,Foundry,2018,Q1,4.76,0.387,0.82,2007,56.4,35.5
+TSMC Dresden,Germany,Foundry,2018,Q2,5.294,1.049,0.786,1966,54.9,26.3
+TSMC Dresden,Germany,Foundry,2018,Q3,5.707,1.162,0.837,1915,41.2,35.1
+TSMC Dresden,Germany,Foundry,2018,Q4,6.113,1.261,0.736,1913,57.8,24.7
+TSMC Dresden,Germany,Foundry,2019,Q1,5.345,0.477,0.881,1914,40.8,35.1
+TSMC Dresden,Germany,Foundry,2019,Q2,5.735,0.636,0.775,1974,30.3,24.2
+TSMC Dresden,Germany,Foundry,2019,Q3,6.346,0.92,1.093,2031,52.1,15.2
+TSMC Dresden,Germany,Foundry,2019,Q4,6.833,1.01,0.687,2060,54.3,28.7
+TSMC Dresden,Germany,Foundry,2020,Q1,5.476,1.014,0.987,2003,32.8,31.8
+TSMC Dresden,Germany,Foundry,2020,Q2,5.918,0.988,1.031,1933,34.6,37.3
+TSMC Dresden,Germany,Foundry,2020,Q3,6.407,1.193,1.023,2030,58.2,29.5
+TSMC Dresden,Germany,Foundry,2020,Q4,6.891,1.161,0.797,1994,52.4,21.8
+TSMC Dresden,Germany,Foundry,2021,Q1,5.584,0.636,0.678,1984,58.9,27.7
+TSMC Dresden,Germany,Foundry,2021,Q2,6.101,1.19,1.012,2059,37.2,32.3
+TSMC Dresden,Germany,Foundry,2021,Q3,6.734,0.788,1.306,2027,39.0,21.7
+TSMC Dresden,Germany,Foundry,2021,Q4,7.2,0.796,1.149,1952,50.5,35.4
+TSMC Dresden,Germany,Foundry,2022,Q1,5.8,0.616,0.631,2039,40.5,25.8
+TSMC Dresden,Germany,Foundry,2022,Q2,6.326,0.534,0.797,1906,57.9,21.1
+TSMC Dresden,Germany,Foundry,2022,Q3,6.785,1.176,0.898,2079,58.2,23.1
+TSMC Dresden,Germany,Foundry,2022,Q4,7.339,1.513,1.465,2065,56.7,21.2
+TSMC Dresden,Germany,Foundry,2023,Q1,5.987,0.559,1.197,1965,53.4,35.2
+TSMC Dresden,Germany,Foundry,2023,Q2,6.473,0.538,0.881,2056,47.3,22.8
+TSMC Dresden,Germany,Foundry,2023,Q3,7.056,1.211,0.869,1902,54.0,30.6
+TSMC Dresden,Germany,Foundry,2023,Q4,7.631,1.212,1.24,2072,48.0,29.5
+TSMC Dresden,Germany,Foundry,2024,Q1,6.939,0.933,0.853,2019,59.6,38.2
+TSMC Dresden,Germany,Foundry,2024,Q2,7.449,0.952,1.138,1942,61.9,39.5
+TSMC Dresden,Germany,Foundry,2024,Q3,8.152,1.468,1.299,1910,43.5,31.9
+TSMC Dresden,Germany,Foundry,2024,Q4,8.746,1.529,1.201,2088,33.7,27.5
+GlobalFoundries Dresden,Germany,Foundry,2015,Q1,3.573,0.424,0.413,3446,48.4,19.5
+GlobalFoundries Dresden,Germany,Foundry,2015,Q2,3.805,0.66,0.699,3287,28.7,34.5
+GlobalFoundries Dresden,Germany,Foundry,2015,Q3,4.235,0.7,0.72,3514,55.3,39.0
+GlobalFoundries Dresden,Germany,Foundry,2015,Q4,4.414,0.601,0.509,3424,37.4,38.0
+GlobalFoundries Dresden,Germany,Foundry,2016,Q1,4.519,0.586,0.475,3240,42.4,17.1
+GlobalFoundries Dresden,Germany,Foundry,2016,Q2,4.913,0.81,0.924,3530,50.4,20.3
+GlobalFoundries Dresden,Germany,Foundry,2016,Q3,5.268,0.633,0.95,3569,29.0,37.4
+GlobalFoundries Dresden,Germany,Foundry,2016,Q4,5.599,0.936,1.105,3388,56.8,16.6
+GlobalFoundries Dresden,Germany,Foundry,2017,Q1,4.638,1.004,0.843,3519,59.9,17.1
+GlobalFoundries Dresden,Germany,Foundry,2017,Q2,5.037,0.552,0.619,3389,37.1,17.5
+GlobalFoundries Dresden,Germany,Foundry,2017,Q3,5.484,0.567,0.629,3560,53.8,39.2
+GlobalFoundries Dresden,Germany,Foundry,2017,Q4,5.831,1.118,0.773,3331,35.9,18.2
+GlobalFoundries Dresden,Germany,Foundry,2018,Q1,4.853,0.846,0.516,3301,55.5,18.7
+GlobalFoundries Dresden,Germany,Foundry,2018,Q2,5.271,0.675,0.983,3282,30.8,27.1
+GlobalFoundries Dresden,Germany,Foundry,2018,Q3,5.809,1.118,0.661,3427,45.2,18.6
+GlobalFoundries Dresden,Germany,Foundry,2018,Q4,6.136,1.027,0.782,3395,30.8,26.5
+GlobalFoundries Dresden,Germany,Foundry,2019,Q1,5.523,0.486,0.783,3385,52.7,29.4
+GlobalFoundries Dresden,Germany,Foundry,2019,Q2,6.112,1.227,0.803,3412,56.6,39.7
+GlobalFoundries Dresden,Germany,Foundry,2019,Q3,6.594,1.349,0.904,3296,44.6,33.5
+GlobalFoundries Dresden,Germany,Foundry,2019,Q4,6.899,1.362,0.939,3522,41.8,23.2
+GlobalFoundries Dresden,Germany,Foundry,2020,Q1,5.584,0.545,0.668,3553,34.0,29.2
+GlobalFoundries Dresden,Germany,Foundry,2020,Q2,5.993,0.965,0.893,3449,35.8,28.8
+GlobalFoundries Dresden,Germany,Foundry,2020,Q3,6.581,0.657,1.034,3292,37.5,20.5
+GlobalFoundries Dresden,Germany,Foundry,2020,Q4,6.949,0.734,1.269,3327,59.5,39.2
+GlobalFoundries Dresden,Germany,Foundry,2021,Q1,5.592,0.741,1.005,3354,31.0,28.9
+GlobalFoundries Dresden,Germany,Foundry,2021,Q2,6.109,0.638,1.022,3304,35.4,36.9
+GlobalFoundries Dresden,Germany,Foundry,2021,Q3,6.619,0.761,0.836,3230,57.6,34.8
+GlobalFoundries Dresden,Germany,Foundry,2021,Q4,7.171,0.726,1.046,3349,31.2,27.2
+GlobalFoundries Dresden,Germany,Foundry,2022,Q1,6.212,0.704,1.186,3389,43.9,34.0
+GlobalFoundries Dresden,Germany,Foundry,2022,Q2,6.794,0.69,1.01,3376,48.3,40.0
+GlobalFoundries Dresden,Germany,Foundry,2022,Q3,7.37,1.443,0.863,3240,35.0,23.5
+GlobalFoundries Dresden,Germany,Foundry,2022,Q4,8.035,1.217,1.298,3539,45.3,27.5
+GlobalFoundries Dresden,Germany,Foundry,2023,Q1,6.063,1.197,0.704,3238,43.3,20.9
+GlobalFoundries Dresden,Germany,Foundry,2023,Q2,6.532,0.78,0.767,3359,55.2,24.8
+GlobalFoundries Dresden,Germany,Foundry,2023,Q3,7.018,1.299,0.79,3492,36.1,31.9
+GlobalFoundries Dresden,Germany,Foundry,2023,Q4,7.644,1.026,0.815,3236,56.1,28.1
+GlobalFoundries Dresden,Germany,Foundry,2024,Q1,6.46,0.829,0.665,3556,50.7,38.3
+GlobalFoundries Dresden,Germany,Foundry,2024,Q2,7.123,0.835,1.148,3460,38.8,36.2
+GlobalFoundries Dresden,Germany,Foundry,2024,Q3,7.632,0.911,1.498,3233,52.3,32.7
+GlobalFoundries Dresden,Germany,Foundry,2024,Q4,8.315,1.39,1.655,3336,39.6,17.0
+X-Fab,Germany,Foundry,2015,Q1,2.009,0.395,0.389,3874,40.7,38.2
+X-Fab,Germany,Foundry,2015,Q2,2.276,0.23,0.448,3978,45.1,21.2
+X-Fab,Germany,Foundry,2015,Q3,2.391,0.349,0.397,4100,53.6,29.4
+X-Fab,Germany,Foundry,2015,Q4,2.589,0.353,0.488,4158,58.9,22.8
+X-Fab,Germany,Foundry,2016,Q1,2.399,0.256,0.284,3936,42.6,35.8
+X-Fab,Germany,Foundry,2016,Q2,2.724,0.264,0.473,4012,37.8,27.3
+X-Fab,Germany,Foundry,2016,Q3,2.94,0.414,0.342,3846,46.6,37.6
+X-Fab,Germany,Foundry,2016,Q4,3.043,0.39,0.527,4063,59.7,35.5
+X-Fab,Germany,Foundry,2017,Q1,2.972,0.612,0.416,3930,28.4,35.7
+X-Fab,Germany,Foundry,2017,Q2,3.192,0.513,0.467,3847,61.3,20.4
+X-Fab,Germany,Foundry,2017,Q3,3.47,0.31,0.553,4095,29.1,31.5
+X-Fab,Germany,Foundry,2017,Q4,3.684,0.384,0.578,3918,59.9,35.5
+X-Fab,Germany,Foundry,2018,Q1,3.177,0.409,0.334,3821,51.5,26.4
+X-Fab,Germany,Foundry,2018,Q2,3.492,0.39,0.564,3901,47.6,24.0
+X-Fab,Germany,Foundry,2018,Q3,3.78,0.555,0.511,3945,55.4,23.2
+X-Fab,Germany,Foundry,2018,Q4,4.069,0.445,0.441,3986,44.4,36.0
+X-Fab,Germany,Foundry,2019,Q1,3.263,0.63,0.595,3953,43.6,22.6
+X-Fab,Germany,Foundry,2019,Q2,3.641,0.562,0.376,3990,41.9,19.0
+X-Fab,Germany,Foundry,2019,Q3,3.956,0.68,0.78,4024,52.3,16.7
+X-Fab,Germany,Foundry,2019,Q4,4.188,0.694,0.812,4064,30.6,23.9
+X-Fab,Germany,Foundry,2020,Q1,3.444,0.677,0.625,4044,40.7,21.4
+X-Fab,Germany,Foundry,2020,Q2,3.934,0.373,0.533,3965,51.0,31.5
+X-Fab,Germany,Foundry,2020,Q3,4.191,0.442,0.485,4130,29.4,25.5
+X-Fab,Germany,Foundry,2020,Q4,4.489,0.465,0.844,4022,35.9,27.6
+X-Fab,Germany,Foundry,2021,Q1,3.9,0.822,0.747,4054,49.4,25.1
+X-Fab,Germany,Foundry,2021,Q2,4.279,0.748,0.611,4092,56.0,18.7
+X-Fab,Germany,Foundry,2021,Q3,4.706,0.925,0.725,4137,42.7,24.5
+X-Fab,Germany,Foundry,2021,Q4,4.971,0.985,0.738,4005,38.5,29.3
+X-Fab,Germany,Foundry,2022,Q1,4.288,0.506,0.432,4191,60.8,24.9
+X-Fab,Germany,Foundry,2022,Q2,4.686,0.853,0.631,4068,55.4,38.7
+X-Fab,Germany,Foundry,2022,Q3,5.148,0.603,1.025,3810,48.5,31.5
+X-Fab,Germany,Foundry,2022,Q4,5.448,0.961,0.61,4175,34.2,30.6
+X-Fab,Germany,Foundry,2023,Q1,4.407,0.69,0.625,3864,33.8,25.5
+X-Fab,Germany,Foundry,2023,Q2,4.883,0.448,0.68,3840,28.6,31.5
+X-Fab,Germany,Foundry,2023,Q3,5.282,0.868,0.614,3893,28.8,35.9
+X-Fab,Germany,Foundry,2023,Q4,5.699,1.195,0.809,3820,29.3,29.3
+X-Fab,Germany,Foundry,2024,Q1,4.701,0.76,0.475,4114,38.4,16.0
+X-Fab,Germany,Foundry,2024,Q2,5.144,0.835,0.719,4189,46.5,21.9
+X-Fab,Germany,Foundry,2024,Q3,5.527,1.142,0.76,4019,29.7,25.7
+X-Fab,Germany,Foundry,2024,Q4,6.053,1.19,1.093,3889,35.7,35.4

@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+.idea/
+.vscode/
+*.ipynb_checkpoints/
+
+# Keep data folder tracked but ignore large DB
+data/*.db
+
+# Keep outputs tracked (charts)
+# models are large — ignore pkl if needed
+# models/*.pkl
