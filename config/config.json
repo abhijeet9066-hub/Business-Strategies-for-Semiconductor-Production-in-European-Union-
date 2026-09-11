@@ -1,0 +1,54 @@
+{
+  "project": "EU Semiconductor Strategy Analytics",
+  "commodity": {
+    "classification": "HS",
+    "code": "8542",
+    "label": "Electronic integrated circuits"
+  },
+  "periods": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "flows": {
+    "X": "Exports",
+    "M": "Imports"
+  },
+  "partner_code": 0,
+  "eu27_iso3": [
+    "AUT",
+    "BEL",
+    "BGR",
+    "HRV",
+    "CYP",
+    "CZE",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "DEU",
+    "GRC",
+    "HUN",
+    "IRL",
+    "ITA",
+    "LVA",
+    "LTU",
+    "LUX",
+    "MLT",
+    "NLD",
+    "POL",
+    "PRT",
+    "ROU",
+    "SVK",
+    "SVN",
+    "ESP",
+    "SWE"
+  ],
+  "comtrade_preview_base": "https://comtradeapi.un.org/public/v1/preview/C/A/HS",
+  "comtrade_reporters_reference": "https://comtradeapi.un.org/files/v1/app/reference/Reporters.json",
+  "request_pause_seconds": 2.5,
+  "max_retries": 10
+}

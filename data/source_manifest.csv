@@ -1,0 +1,10 @@
+asset,layer,source_or_derivation,status,notes
+data/raw/comtrade_reporters_reference.json,raw,UN Comtrade reference files,generated,"Reporter-code lookup snapshot"
+data/raw/comtrade_preview_snapshot.json,raw,UN Comtrade public preview API,generated,"Raw HS8542 annual query responses for EU27"
+data/raw/extraction_metadata.json,raw,src/01_extract_comtrade.py,generated,"Retrieval timestamp, hashes and row coverage"
+data/raw/policy_facts.csv,raw,European Commission official pages,curated,"Policy facts with source URLs and interpretation notes"
+data/processed/member_state_trade_year.csv,processed,src/02_build_strategy_analytics.py,generated,"Country-year HS8542 import/export analytics"
+data/processed/country_strategy_summary.csv,processed,src/02_build_strategy_analytics.py,generated,"Country endpoint, CAGR and ranking summary"
+data/processed/eu27_2024_rankings.csv,processed,src/02_build_strategy_analytics.py,generated,"2024 EU27 member-state rankings"
+data/processed/trade_data_quality.csv,processed,src/02_build_strategy_analytics.py,generated,"Coverage and missingness checks"
+data/processed/eu_semiconductor_strategy.sqlite,warehouse,src/03_build_sqlite.py,generated,"SQLite analytical warehouse"

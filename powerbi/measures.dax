@@ -1,0 +1,32 @@
+Reported Exports USD =
+SUM(TradeYear[exports_usd])
+
+Reported Imports USD =
+SUM(TradeYear[imports_usd])
+
+Trade Balance USD =
+[Reported Exports USD] - [Reported Imports USD]
+
+Total Reported Trade USD =
+[Reported Exports USD] + [Reported Imports USD]
+
+Export Import Ratio =
+DIVIDE(
+    [Reported Exports USD],
+    [Reported Imports USD]
+)
+
+2024 Reported Exports USD =
+CALCULATE(
+    [Reported Exports USD],
+    TradeYear[year] = 2024
+)
+
+2024 Reported Imports USD =
+CALCULATE(
+    [Reported Imports USD],
+    TradeYear[year] = 2024
+)
+
+Countries Represented =
+DISTINCTCOUNT(TradeYear[iso3])
